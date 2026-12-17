@@ -1,0 +1,19 @@
+{
+  "repository": {
+    "name": "aws-cdk-node"
+  },
+  "build": {
+    "args": {
+      "global": {
+        "AWS_CDK_VERSION": "2.1151.0"
+      },
+      "matrix": [
+        {
+          "NODE_IMAGE": "node:24-trixie-slim",
+          "TAG": "2.1151.0-node24"
+        }
+      ]
+    }
+  },
+  "update": "2026-12-17T12:00:00Z"
+}
